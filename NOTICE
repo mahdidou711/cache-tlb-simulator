@@ -1,0 +1,12 @@
+Upstream attribution
+
+include/cache.h and the base benchmark scaffolding in src/prog-dotproduct.c,
+src/prog-matvec.c, src/prog-matmult-ijk.c, src/prog-matmult-ikj.c, and
+src/prog-matmult-bloc.c derive from an existing C cache simulator. The initial
+import also contained the base TLB scaffolding in include/tlb.h and
+src/prog-matmult-tlb.c. The upstream redistribution terms have not been verified.
+
+The MIT license in LICENSE covers Mehdi Bouama's original contributions,
+including the LRU TLB implementation added to include/tlb.h, tests/test_tlb.c,
+the Makefile, documentation, and original changes and translations to the
+inherited sources.
