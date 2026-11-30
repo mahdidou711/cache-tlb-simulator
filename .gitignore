@@ -1,0 +1,20 @@
+# Build products and benchmark output
+build/
+results/
+res-*
+bin/
+*.o
+*.obj
+*.a
+*.so
+*.out
+*.exe
+
+# Temporary files
+*.tmp
+*.log
+*~
+
+# IDE settings
+.vscode/
+.idea/
